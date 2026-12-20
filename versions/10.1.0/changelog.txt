@@ -1,0 +1,11 @@
+Cantv X — 10.1.0
+
+- ➕ Nueva versión **Cantv X Lite** para PCs de gama baja (menos efectos y gráficos más ligeros)
+- ➕ **AutoModpack**: al entrar a mc.cantv.us se instalan solos los mods del servidor
+- ➕ **Cantv Wanted 2.0**: niveles I a VI, recompensas, cajas de botín, tablón de recompensas, carteles, rastreador y máscara
+- ➕ Nuevo End: **Nullscape** y **End's Phantasm**
+- ➕ Se agregó **Heart Crystals** y **Progressive Hearts** (más vida máxima)
+- ➕ Se agregó **JEI Optimizer** (JEI carga más rápido)
+- ➕ Nueva wiki del modpack: **play.cantv.us/wiki**
+- ➖ Se quitó **Stellarity**, **YUNG's Better End Island**, **Rechiseled** y librerías sin uso
+- ℹ️ Muchas correcciones de errores y crasheos

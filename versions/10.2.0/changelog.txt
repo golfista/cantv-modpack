@@ -1,0 +1,14 @@
+Cantv X — 10.2.0
+
+- ➕ **Armas nuevas**: packs de **Resident Evil**, **Weapons and Tactics (Ready or Not)** y **Titanfall 2 / Apex**
+- ✏️ Actualizados los packs de **Blue Archive** (1.5.0 y JP 1.25.2) y **Valorant** (0.1.7)
+- ✏️ **Balance de armas**: 4 niveles, el daño extremo se bajó (ningún disparo al cuerpo a distancia mata de un golpe a alguien con netherite)
+- ✏️ Las armas ahora se fabrican con materiales de otros mods (Create, Alex's Caves, Twilight Forest y jefes de Cataclysm); las armas débiles siguen siendo baratas
+- ➕ Más hechizos: **Discerning The Eldritch** y **Magic From The East**
+- ➕ Mods de Create: **Create Food**, **Central Kitchen**, **Power Loader**, **Enchantment Industry Plus**, **Submarine** y **Blueprinted**
+- ➕ **Cantv Wanted 2.1**: Insignia de cazador, Catalejo de recompensas, Esposas (arrestar sin matar), Trampa, Brújula de cazador, Bomba de humo, Papeles falsos, Soborno, Tótem señuelo, Celda y Libro de buscados
+- ✏️ Las recetas de Wanted ahora usan materiales de otros mods
+- ➕ **Flerovium** y **Sodium Leaf Culling** (más FPS)
+- ➕ El contador de mods aparece en la pantalla de título
+- ✏️ Mods actualizados: Sophisticated Storage, Supplementaries, Friends & Foes y más
+- ℹ️ Mundo nuevo en el servidor

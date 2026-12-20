@@ -1,0 +1,11 @@
+Cantv X — 10.0.0
+
+- ℹ️ El modpack se actualizó a **Minecraft 1.21.1** con **NeoForge** (antes 1.20.1 Forge)
+- ℹ️ Nuevo nombre: **Cantv X**
+- ➕ Nueva pantalla de título con fondo animado, logo y botón de **Jugar** directo al servidor
+- ➕ Se agregó **Sodium**, **Iris** y **Sodium Extra** (reemplazan a Embeddium y Oculus)
+- ➕ Se agregó **Spatial GUI** (cofres y menús en 3D)
+- ➕ Se agregó el mod **Cantv Wanted** (sistema de buscados, recompensas y grupos)
+- ➖ Se quitó **Baritone** y **Full Brightness** (no se permiten trucos)
+- ➖ Se quitaron mods sin versión para 1.21.1
+- ℹ️ Mejor rendimiento en PCs de gama baja
