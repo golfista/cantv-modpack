@@ -1,0 +1,10 @@
+Cantv X — 10.3.0
+
+- ✏️ **Daño de armas por nivel**: contra alguien con armadura de netherite completa, las armas T1/T2 necesitan 5 tiros, T3 4 tiros y T4 3 tiros
+- ✏️ **Francotiradores, pistolas pesadas (Deagle) y lanzacohetes** pueden matar de un tiro
+- ✏️ La munición de lanzacohetes ahora cuesta **diamantes y chatarra de netherite**
+- ✏️ Las recetas de armas cuestan más (x1.5) y las T3 piden un drop de jefe (Naga, Yeti Alfa, Ur-Ghast, Hidra...)
+- ➕ **Distant Horizons** en los servidores: se ve el terreno lejano
+- ➕ Se agregó **Flerovium** y **Sodium Leaf Culling** (más FPS)
+- ✏️ La tecla del narrador (Ctrl+B) ya no hace nada
+- ℹ️ Correcciones de errores
