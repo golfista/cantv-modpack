@@ -1,0 +1,10 @@
+Cantv X — 10.3.1
+
+- ✏️ **Vidrio conectado por defecto**: el vidrio y los paneles normales se ven como una sola ventana (paquete de recursos Fusion Connected Glass, activado)
+- 🔧 **Armas arregladas**: Desert Eagle, FN FAL, SCAR-H, M1014 y RPG-7 vuelven a verse bien, y aparecen Kar98k, HK-416, M320, DB-4 Ursus, FN Evolys y M1866
+- ✏️ Los packs de armas ahora van comprimidos: la primera conexión descarga 257 archivos en vez de ~12.000
+- ✏️ **Caja de Recompensa** nueva: primero ves todos los premios con sus probabilidades y luego pulsas **Girar**; 86 premios, más armas y equipo; pity a 80
+- ➕ **Cofre pirata en el spawn**: cada jugador puede reclamarlo una vez
+- ➕ **Modo local** en Opciones: JUGAR y SERVIDOR DE PRUEBA usan la red de casa (LAN)
+- ✏️ El spawn está protegido: no se puede romper y no aparecen monstruos
+- ℹ️ Correcciones de errores
