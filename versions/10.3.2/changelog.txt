@@ -1,0 +1,10 @@
+Cantv X — 10.3.2
+
+- ➕ **Soporte para mando** (Xbox, PlayStation, Steam Deck): controles pensados para el pack, menú radial con mochila, waypoints, ping, emotes, voz y armas; los iconos de botones cambian solos según tu mando
+- ➕ **Discord**: tu estado muestra la dimensión en la que estás (con su icono) y la versión del modpack
+- ✏️ **Primera conexión sin descargas**: el pack ya trae los mods del servidor, así que entras directo sin reiniciar
+- ✏️ **Modo local**: entrar por la red de casa ya no muestra el aviso de archivos sin verificar
+- ✏️ En el spawn ya puedes comer, tomar pociones y hacer PvP
+- ✏️ Los cofres de Lootr se ven como cofres normales
+- ➖ Se quitaron las recetas de Connected Glass (el vidrio normal ya se conecta solo)
+- ℹ️ Correcciones de errores
