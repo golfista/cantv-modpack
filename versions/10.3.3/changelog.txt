@@ -1,0 +1,9 @@
+Cantv X — 10.3.3
+
+- ✏️ **TPA**: las solicitudes salen en el chat con un botón **[Aceptar]** y un sonido; las viejas ya no bloquean las nuevas
+- ✏️ **Pings**: los ve todo el que esté a menos de 500 bloques, sin importar su canal
+- ✏️ **Armas**: hacen 20% más de daño; RPG-7, M320, Taurus 500, MCX Spear, munición .30-06 y escudo cegador son más difíciles de fabricar
+- ✏️ **Chat de voz**: en instalaciones nuevas se activa al hablar (pulsa , para silenciarte); pulsar para hablar está en `
+- ✏️ Teclas movidas: habilidades de Relics \, control con ratón de Immersive Aircraft Insert, perfiles de Spatial GUI Inicio
+- ✏️ **Mando**: ParCool ya sigue la dirección del stick
+- ℹ️ Packs de armas arreglados: Otogi 82, G36C, silenciadores de MCS2 y nombres que faltaban
