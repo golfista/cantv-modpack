@@ -1,0 +1,20 @@
+Cantv X — 10.4.0
+
+Nuevo
+- 🎨 Pantalla de gráficos (Opciones → Gráficos): 7 niveles, de Papa a Ultra, y puedes cambiar cada ajuste. Desde la 10.4, lo que elijas se mantiene al actualizar el modpack.
+- 📖 Cargar recetas al entrar: elige si la lista de recetas (JEI) se carga al entrar o la primera vez que abres el inventario. Recomendado en SÍ para PCs lentas.
+- 🗺️ Minimapa: ahora ves a los jugadores a menos de 500 bloques. No se ve a los jugadores buscados ni a quien lleve una Máscara de Disfraz. Tu grupo siempre te ve.
+- 🏴‍☠️ Cofre del Token Pirata: solo reciben el token quien lo abre y los jugadores a menos de 30 bloques.
+- 🛠️ Registros de fallos: si el juego falla, se congela o pierde la conexión, puede enviarnos el registro. Primero te pregunta, y puedes cambiarlo en Opciones.
+
+Arreglado
+- 🧊 Las instalaciones nuevas perdían todos los packs de recursos (cristal conectado, cultivos 3D, animaciones). Si los tienes apagados, actívalos en Opciones → Paquetes de recursos.
+- 🎮 Mando: B ahora esquiva, y la cruceta en el inventario ya no cierra el juego.
+- 🌍 Los mundos de un jugador podían quedar bloqueados como "Incompatible" después de actualizar.
+
+Cambios
+- 🪶 Lite ya no trae Distant Horizons (terreno lejano): usa menos memoria y mucho menos internet.
+- 🤸 El salto automático de ParCool viene apagado en mundos nuevos de un jugador. Actívalo con Alt+P → Setting → Action.
+
+ℹ️ Pack normal: si te quedas en la 10.3, pierdes el terreno lejano al entrar al servidor. Actualiza a la 10.4 para recuperarlo.
+ℹ️ Actualizar a la 10.4 puede reiniciar tus ajustes de vídeo una última vez.

@@ -98,6 +98,11 @@
     {
       "id": "10.3.5",
       "releasedAt": 1797920962879
+    },
+    {
+      "id": "10.4.0",
+      "updateType": "MINOR",
+      "releasedAt": 1797934272697
     }
   ]
 }
