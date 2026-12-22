@@ -1,0 +1,6 @@
+Cantv X — 10.3.5
+
+- 🔧 Arreglado el cuadro rojo "SHADER NOT FOUND" sobre el menú en instalaciones nuevas; el pack ahora incluye el shader Complementary Unbound, apagado
+- ℹ️ Si ya usas shaders, al actualizar pueden apagarse una vez: solo vuelve a activarlos
+- ℹ️ Lite no tiene cambios aparte del número de versión
+- 🔧 Si vienes de la 10.3.2 o 10.3.3: también trae el arreglo del botón JUGAR de la 10.3.4
