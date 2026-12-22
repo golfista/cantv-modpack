@@ -1,0 +1,6 @@
+Cantv X — 10.3.4
+
+- 🔧 **Botón JUGAR arreglado**: la 10.3.2 y la 10.3.3 venían con el "Modo local" activado; si no actualizas, desactívalo en Opciones → Modo local
+- ✏️ La lista de servidores solo trae los servidores públicos
+- ✏️ Un jugador: las pesadillas y los monstruos ya no te interrumpen el sueño
+- ➖ Ya no se incluye el mod Omnilook
